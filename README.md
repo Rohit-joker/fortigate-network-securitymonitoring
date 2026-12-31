@@ -638,24 +638,13 @@ The following enhancements are planned for future development:
 fortigate-network-security-monitoring/
 │
 ├── README.md
-├── LICENSE
-├── .gitignore
-├── CHANGELOG.md
-│
-├── docs/
-│   └── architecture.md
-│
+├── documentaion
 ├── configuration/
 │   ├── rsyslog/
 │   ├── alloy/
 │   └── loki/
-│
-├── dashboards/
-│   └── fortigate-dashboard.json
-│
-├── screenshots/
-│
-└── queries/
+├── output screenshots/
+
 ```
 
 The README contains the main project documentation. Additional files can be added as the project evolves.
@@ -679,10 +668,10 @@ Areas of Interest:
 http://rohit-dhotre-cybersec.netlify.app/
 
 💻 **GitHub:**  
-[Add your GitHub profile URL]
+https://github.com/Rohit-joker/fortigate-network-securitymonitoring
 
 🔗 **LinkedIn:**  
-[Add your LinkedIn profile URL]
+www.linkedin.com/in/rohitdhotretechnologyst
 
 ---
 
